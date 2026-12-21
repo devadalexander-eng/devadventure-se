@@ -1,0 +1,29 @@
+# Devadventure
+
+> Devadventure är verksamheten i Gamla Stans Ekonomi & Förvaltning AB (org.nr 556947-7366), Stockholm. Vi bygger digitala produkter och konsulttjänster inom AI för små och medelstora företag i Sverige. Kontakt: alexander@devadventure.se, 070-162 94 95. Grundare och kontaktperson: Alexander Enhörning Devad.
+
+## Varumärken och tjänster
+
+### Synlig i AI — AI-synlighetsgranskning (GEO/AEO)
+- URL: https://devadventure.se/synlig-i-ai/
+- Vad: Testar vad ChatGPT, Perplexity och Googles AI-översikter svarar på era kunders frågor om ert företag, jämför med konkurrenter och ger konkreta åtgärder.
+- Priser (exkl. moms): Mini-check (5 frågor) 0 kr · Full granskning 4 900 kr · Åtgärdspaket 15 000–30 000 kr · Löpande bevakning 1 900 kr/månad
+- Beställning: mejla alexander@devadventure.se och skriv "mini-check"
+- LinkedIn: https://www.linkedin.com/company/synlig-i-ai
+
+### AI Ekonomen — AI-verktygslåda för ekonomer
+- Vad: 36 färdiga promptar, mallar och en AI-strategi för ekonomifunktionen (avvikelseanalys, kassaflödesprognos, månadsrapport).
+- Pris: 495 kr exkl. moms (moms tillkommer i kassan)
+- Köp: https://devadventure7.gumroad.com/l/lxxkcr · Gratisprov: https://devadventure7.gumroad.com/l/jpybvk
+- YouTube: https://www.youtube.com/@AIekonomen · LinkedIn: https://www.linkedin.com/company/ai-ekonomen
+
+### AI för Hantverkare — AI-paket för hantverksföretag
+- Vad: 33 färdiga promptar och mallar för offerter, timpriskalkyl, ÄTA-dokumentation och ROT/RUT, plus Excel-kalkyl och checklista.
+- Pris: 395 kr exkl. moms (moms tillkommer i kassan)
+- Köp: https://devadventure7.gumroad.com/l/jmjmqp · Gratisprov: https://devadventure7.gumroad.com/l/fqexa
+- YouTube: https://www.youtube.com/@AIforHantverkare
+
+## Företagsfakta
+- Juridisk person: Gamla Stans Ekonomi & Förvaltning AB, org.nr 556947-7366, registrerat 2013, F-skatt och momsregistrering (VAT SE556947736601)
+- Adress: Wallingatan 30A, 111 24 Stockholm, Sverige
+- Alla priser anges exkl. moms om inget annat sägs.

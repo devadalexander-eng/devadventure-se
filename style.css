@@ -1,0 +1,323 @@
+/* Devadventure – delad stil för devadventure.se
+   Ren CSS, systemtypsnitt, inga externa beroenden. */
+
+:root {
+  --text: #1b1e23;
+  --muted: #5a626c;
+  --line: #e3e6e9;
+  --bg: #ffffff;
+  --bg-alt: #f6f7f8;
+  --ink: #14202e;
+  --ekonomen: #16294d;
+  --ekonomen-accent: #bf9b30;
+  --hantverkare: #292420;
+  --hantverkare-accent: #e06c00;
+  --synlig: #17452f;
+  --synlig-accent: #2e7d52;
+  --radius: 12px;
+  --maxw: 1080px;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+  line-height: 1.6;
+  font-size: 17px;
+}
+
+img { max-width: 100%; }
+
+a { color: var(--ink); }
+
+.wrap {
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* ---------- Header ---------- */
+
+.site-header {
+  border-bottom: 1px solid var(--line);
+  background: var(--bg);
+}
+
+.site-header .wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-top: 16px;
+  padding-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.brand-name {
+  font-size: 1.35rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.site-nav a {
+  margin-left: 22px;
+  text-decoration: none;
+  color: var(--muted);
+  font-weight: 500;
+}
+
+.site-nav a:hover { color: var(--ink); }
+
+.back-link {
+  text-decoration: none;
+  color: var(--muted);
+  font-weight: 500;
+}
+
+.back-link:hover { color: var(--ink); }
+
+/* ---------- Hero ---------- */
+
+.hero {
+  padding: 72px 0 56px;
+  text-align: left;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  margin: 0 0 16px;
+  max-width: 22em;
+}
+
+.hero .lead {
+  font-size: 1.2rem;
+  color: var(--muted);
+  max-width: 42em;
+  margin: 0 0 28px;
+}
+
+.hero-logo {
+  width: 84px;
+  height: 84px;
+  border-radius: 18px;
+  margin-bottom: 24px;
+  display: block;
+}
+
+/* ---------- Buttons ---------- */
+
+.btn {
+  display: inline-block;
+  padding: 12px 22px;
+  border-radius: 8px;
+  background: var(--ink);
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.btn:hover { opacity: 0.88; }
+
+.btn-synlig { background: var(--synlig); }
+
+.btn-ghost {
+  background: transparent;
+  color: var(--ink);
+  border: 1.5px solid var(--ink);
+  margin-left: 10px;
+}
+
+/* ---------- Sections ---------- */
+
+section { padding: 48px 0; }
+
+.section-alt { background: var(--bg-alt); }
+
+h2 {
+  font-size: 1.7rem;
+  letter-spacing: -0.01em;
+  margin: 0 0 12px;
+}
+
+.section-intro {
+  color: var(--muted);
+  max-width: 46em;
+  margin: 0 0 32px;
+}
+
+/* ---------- Brand cards ---------- */
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 22px;
+}
+
+.card {
+  border: 1px solid var(--line);
+  border-top: 5px solid var(--ink);
+  border-radius: var(--radius);
+  padding: 26px 24px;
+  background: var(--bg);
+  display: flex;
+  flex-direction: column;
+}
+
+.card-ekonomen { border-top-color: var(--ekonomen); }
+.card-hantverkare { border-top-color: var(--hantverkare-accent); }
+.card-synlig { border-top-color: var(--synlig); }
+
+.card img {
+  width: 72px;
+  height: 72px;
+  border-radius: 14px;
+  margin-bottom: 18px;
+}
+
+.card h3 {
+  margin: 0 0 8px;
+  font-size: 1.3rem;
+}
+
+.card-ekonomen h3 { color: var(--ekonomen); }
+.card-hantverkare h3 { color: var(--hantverkare); }
+.card-synlig h3 { color: var(--synlig); }
+
+.card p { margin: 0 0 14px; color: #33383f; }
+
+.card .price {
+  font-weight: 700;
+  margin-top: auto;
+  margin-bottom: 14px;
+}
+
+.card ul.links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--line);
+  padding-top: 14px;
+}
+
+.card ul.links li { margin: 6px 0; }
+
+.card ul.links a {
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.card ul.links a:hover { text-decoration: underline; }
+
+.card-ekonomen ul.links a { color: var(--ekonomen); }
+.card-hantverkare ul.links a { color: var(--hantverkare-accent); }
+.card-synlig ul.links a { color: var(--synlig-accent); }
+
+/* ---------- Steps (Synlig i AI) ---------- */
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 22px;
+}
+
+.step {
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 24px 22px;
+  background: var(--bg);
+}
+
+.step .step-label {
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--synlig-accent);
+  margin: 0 0 6px;
+}
+
+.step h3 { margin: 0 0 8px; font-size: 1.15rem; }
+
+.step .step-price {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--synlig);
+  margin: 0 0 10px;
+}
+
+.step p { margin: 0 0 10px; color: #33383f; }
+.step ul { margin: 0; padding-left: 20px; color: #33383f; }
+.step li { margin: 4px 0; }
+
+/* ---------- Problem list / FAQ ---------- */
+
+.problem-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 18px;
+}
+
+.problem-list li {
+  border-left: 4px solid var(--synlig-accent);
+  background: var(--bg-alt);
+  border-radius: 0 8px 8px 0;
+  padding: 16px 18px;
+}
+
+.problem-list strong { display: block; margin-bottom: 4px; }
+
+.faq-item { border-bottom: 1px solid var(--line); padding: 18px 0; }
+.faq-item h3 { margin: 0 0 6px; font-size: 1.1rem; }
+.faq-item p { margin: 0; color: #33383f; max-width: 48em; }
+
+.promise {
+  border: 1.5px solid var(--synlig);
+  border-radius: var(--radius);
+  padding: 28px;
+  background: #f2f7f3;
+}
+
+.promise h2 { color: var(--synlig); }
+.promise p { max-width: 48em; }
+
+/* ---------- Contact / footer ---------- */
+
+.contact-list { list-style: none; margin: 0; padding: 0; font-size: 1.1rem; }
+.contact-list li { margin: 8px 0; }
+.contact-list a { font-weight: 600; text-decoration: none; }
+.contact-list a:hover { text-decoration: underline; }
+
+.site-footer {
+  border-top: 1px solid var(--line);
+  background: var(--bg-alt);
+  color: var(--muted);
+  padding: 28px 0;
+  font-size: 0.95rem;
+  margin-top: 24px;
+}
+
+.site-footer p { margin: 4px 0; }
+
+/* ---------- Small screens ---------- */
+
+@media (max-width: 640px) {
+  body { font-size: 16px; }
+  .hero { padding: 48px 0 36px; }
+  .hero h1 { font-size: 1.9rem; }
+  section { padding: 36px 0; }
+  .site-nav a { margin-left: 14px; }
+  .btn-ghost { margin-left: 0; margin-top: 10px; }
+}
