@@ -24,7 +24,7 @@ devadventure-webb/
   - *AI Ekonomen* (marinblå/guld) – verktygslåda 495 kr exkl. moms, länkar till Gumroad (produkt + gratisprov), YouTube @AIekonomen och LinkedIn.
   - *AI för Hantverkare* (mörk/orange) – paket 395 kr exkl. moms, länkar till Gumroad (produkt + gratisprov), YouTube @AIforHantverkare och Facebook-sidan.
   - *Synlig i AI* (djupgrön) – länk till undersidan och LinkedIn.
-  - Om-sektion och kontakt (devadventure7@gmail.com, 070-162 94 95). Footer med AB, org.nr och adress på båda sidorna.
+  - Om-sektion och kontakt (alexander@devadventure.se, 070-162 94 95). Footer med AB, org.nr och adress på båda sidorna.
 - **Synlig i AI-sidan** bygger på det godkända textutkastet i `~/workspace/ai-synlighet/utskick-4-januari/landningssida-utkast.md`: hero, problemsektion, fyra steg (gratis mini-check 0 kr · full granskning 4 900 kr exkl. moms · åtgärdspaket 15 000–30 000 kr exkl. moms · bevakning 1 900 kr/mån exkl. moms), ärlighetsförbehåll om att AI-placeringar aldrig garanteras, FAQ och kontakt med mailto-knapp för mini-check (ämne förifyllt).
 
 ## Uppladdning till Loopia
@@ -40,7 +40,7 @@ Sidorna använder relativa sökvägar och fungerar direkt utan konfiguration. Ko
 
 ## Att göra efter lansering
 
-1. **Domänmejl:** När `alexander@devadventure.se` är uppsatt på Loopia, byt kontaktmejlen på båda sidorna (startsida + Synlig i AI-sidan, inklusive mailto-länkarna för mini-check) från `devadventure7@gmail.com` till den nya adressen. Uppdatera samtidigt mejlsignaturen och LinkedIn-sidornas webbplats-/kontaktfält.
+1. **Domänmejl:** ✅ KLART 2026-12-21 — `alexander@devadventure.se` skapad på Loopia, kontaktmejlen bytt på båda sidorna (startsida + Synlig i AI-sidan, inklusive mailto-länkarna för mini-check) från `devadventure7@gmail.com` till den nya adressen. Uppdatera samtidigt mejlsignaturen och LinkedIn-sidornas webbplats-/kontaktfält.
 2. **LinkedIn:** Fyll i `devadventure.se` som webbplats på företagssidorna för AI Ekonomen och Synlig i AI.
 3. **Priser:** Håll priserna på sajten i synk med Gumroad – AI Ekonomen går till 795 kr och AI för Hantverkare till 595 kr efter lanseringsperioden (50 köpare).
 4. **Kundcase:** Första riktiga Synlig i AI-caset (före/efter-omtest) blir tjänstesidans starkaste innehåll den dagen det finns – lägg till under en egen rubrik, utan påhittade citat före dess.
