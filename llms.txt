@@ -1,6 +1,6 @@
-# Devadventure
+# DevadVenture
 
-> Devadventure är verksamheten i Gamla Stans Ekonomi & Förvaltning AB (org.nr 556947-7366), Stockholm. Vi bygger digitala produkter och konsulttjänster inom AI för små och medelstora företag i Sverige. Kontakt: alexander@devadventure.se, 070-162 94 95. Grundare och kontaktperson: Alexander Enhörning Devad.
+> DevadVenture är verksamheten i Gamla Stans Ekonomi & Förvaltning AB (org.nr 556947-7366), Stockholm. Vi bygger digitala produkter och konsulttjänster inom AI för små och medelstora företag i Sverige. Kontakt: alexander@devadventure.se, 070-162 94 95. Grundare och kontaktperson: Alexander Enhörning Devad.
 
 ## Varumärken och tjänster
 

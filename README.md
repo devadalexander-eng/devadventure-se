@@ -1,6 +1,6 @@
-# Devadventure – företagswebbplats
+# DevadVenture – företagswebbplats
 
-Statisk webbplats för Devadventure, verksamheten i Gamla Stans Ekonomi & Förvaltning AB (org.nr 556947-7366). Byggd 2026-12-21. Ren HTML/CSS utan externa beroenden, ramverk eller JavaScript – snabb, mobilvänlig och enkel att underhålla.
+Statisk webbplats för DevadVenture, verksamheten i Gamla Stans Ekonomi & Förvaltning AB (org.nr 556947-7366). Byggd 2026-12-21. Ren HTML/CSS utan externa beroenden, ramverk eller JavaScript – snabb, mobilvänlig och enkel att underhålla.
 
 ## Filstruktur
 
@@ -20,7 +20,7 @@ devadventure-webb/
 
 ## Innehåll i korthet
 
-- **Startsidan** presenterar paraplyvarumärket Devadventure med tre varumärkeskort i egna färger:
+- **Startsidan** presenterar paraplyvarumärket DevadVenture med tre varumärkeskort i egna färger:
   - *AI Ekonomen* (marinblå/guld) – verktygslåda 495 kr exkl. moms, länkar till Gumroad (produkt + gratisprov), YouTube @AIekonomen och LinkedIn.
   - *AI för Hantverkare* (mörk/orange) – paket 395 kr exkl. moms, länkar till Gumroad (produkt + gratisprov), YouTube @AIforHantverkare och Facebook-sidan.
   - *Synlig i AI* (djupgrön) – länk till undersidan och LinkedIn.
